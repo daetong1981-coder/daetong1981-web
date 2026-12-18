@@ -1,0 +1,20 @@
+# robots.txt for https://daetong0045.co.kr
+# (주)대통운수 · 경북 칠곡군 왜관읍 오솔1길 2 · T. 054-974-0045
+
+User-agent: *
+Allow: /
+
+# 네이버·다음 등 국내 검색 로봇
+User-agent: Yeti
+Allow: /
+
+User-agent: Daumoa
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://daetong0045.co.kr/sitemap.xml
